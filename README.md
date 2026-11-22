@@ -1,0 +1,31 @@
+# PanoramicView
+
+[now-on-havoc]: https://havoc.app/package/panoramic
+
+[<img width="150" src="https://docs.havoc.app/img/badges/get_square.svg" />][now-on-havoc]
+
+Two apps, full size, one swipe apart.
+
+[简体中文](README.zh-CN.md)
+
+## Compatibility
+
+- iOS 15.0 and later
+- Rootless and roothide jailbreaks
+
+## Usage
+
+- **Pair apps**: In an app, swipe up from the bottom and hold until “Release to keep” appears at the top. Let go, then open a second app.
+- **Switch**: Tap the card peeking from the edge, or drag the divider between the two cards.
+- **Unpair**: Keep pulling the current app toward the screen edge, and it goes back to full screen.
+- **Menu**: Tap the handle on the divider to swap positions, rename the pair, or save it to the Home Screen. In landscape, you can also let the current app fill the screen and keep the other one in Slide Over.
+- **Drag and drop**: Drag content onto the other card to switch to it, then drop it in place.
+- **Picture in Picture**: A landscape video playing from the top app docks above the bottom app instead of floating over it.
+
+A pair shows up as a single card in the App Switcher. Swiping it away only unpairs the apps.
+
+A pair icon on the Home Screen restores what was saved with it: the order of the two apps, the main app, and whether the pair opens in Slide Over. An icon saved without Slide Over opens in the ordinary layout even if you turned on Slide Over later. In Slide Over, a saved pair opens on the app that fills the screen. Going back to the same pair straight from the App Switcher keeps Slide Over open; going Home, switching to another app, or locking the iPhone closes it.
+
+## Links
+
+Links open pairs from Shortcuts or other apps. See [Links](URL-SCHEME.md).
