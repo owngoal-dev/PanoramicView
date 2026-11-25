@@ -2,22 +2,33 @@
 
 [English](URL-SCHEME.md)
 
-用链接可以打开组合，适用于快捷指令（“打开 URL”操作）或任何能打开 URL 的 App。
+用链接可以直接打开组合。你可以在快捷指令的“打开 URL”操作里使用，也可以从任何能打开网址的 App 打开。
 
-## 打开组合
+链接有两种写法：
+
+| 写法 | 用途 |
+| --- | --- |
+| `pair?top=…&bottom=…` | 打开由两个指定 App 组成的组合 |
+| `pair?app=…` | 让一个 App 与当前 App 组成组合 |
+
+链接里的 App 用包名表示，例如 Safari 是 `com.apple.mobilesafari`，备忘录是 `com.apple.mobilenotes`。
+
+## 打开指定的组合
 
 ```
 App-prefs://panoramic/pair?top=com.apple.mobilesafari&bottom=com.apple.mobilenotes
 ```
 
-| 参数 | 取值 | 含义 |
-| --- | --- | --- |
-| `top`、`bottom` | 包名 | 上下两个 App，必填。 |
-| `main` | `top` 或 `bottom` | 主 App：以普通布局打开时作为当前 App 的那一个。 |
-| `slideover` | `top` 或 `bottom` | 横屏时放进侧拉的 App。 |
-| `name` | 文字 | 组合的名称。空格等特殊字符需要百分号编码。 |
+| 参数 | 必填 | 取值 | 说明 |
+| --- | --- | --- | --- |
+| `top` | 是 | 包名 | 上方的 App |
+| `bottom` | 是 | 包名 | 下方的 App |
+| `main` | 否 | `top` 或 `bottom` | 主 App，即打开组合后正在使用的那一个 |
+| `slideover` | 否 | `top` 或 `bottom` | 横屏时放进侧拉的那一个 |
+| `name` | 否 | 文字 | 组合的名称。空格等特殊字符需要百分号编码，例如空格写作 `%20` |
 
-两个 App 已经组合过，链接就打开那个组合，只改动链接里写明的项，没写的保持原样；否则新建组合。
+- 这两个 App 还没有组合过：新建组合。
+- 已经组合过：打开原来的组合，只改动链接里写了的项，其余保持不变。
 
 ## 与当前 App 组合
 
@@ -26,21 +37,32 @@ App-prefs://panoramic/pair?app=com.apple.mobilenotes
 App-prefs://panoramic/pair?app=com.apple.mobilenotes&from=bottom
 ```
 
-| 参数 | 取值 | 含义 |
-| --- | --- | --- |
-| `app` | 包名 | 要与当前 App 组合的 App，必填。 |
-| `from` | `top` 或 `bottom` | 竖屏新建组合时，这个 App 从哪一边进入：`top` 从上方进入、停在上方，与“从通知组合”相同；`bottom` 从下方进入、停在下方，与“从其他 App 组合”相同。不写时为 `top`。 |
+| 参数 | 必填 | 取值 | 说明 |
+| --- | --- | --- | --- |
+| `app` | 是 | 包名 | 要与当前 App 组合的 App |
+| `from` | 否 | `top` 或 `bottom` | 竖屏时从哪一边加入：`top` 从上方加入，与“从通知组合”相同；`bottom` 从下方加入，与“从其他 App 组合”相同。不写时为 `top` |
 
-链接打开这个 App，并与当前 App 组成组合，不论“从通知组合”和“从其他 App 组合”是否打开：竖屏时它按 `from` 停在上方或下方，作为主 App；两个 App 已经组合过，就打开那个组合，并以它为主 App，上下位置保持不变。横屏时按“横屏组合”和“侧拉”的设置进入，与 `from` 无关。当前已经是组合时，组合里的 App 会切换为当前 App，其他 App 单独打开。在主屏幕或多任务上，或 iPhone 已锁定时，只是正常打开这个 App。
+打开链接时：
+
+- **正在全屏使用一个 App**：打开链接里的 App，与它组成组合，链接里的 App 成为当前 App。
+  - 竖屏时，按 `from` 从上方或下方加入。
+  - 横屏时，按“横屏组合”和“侧拉”的设置加入，`from` 不起作用；“横屏组合”关闭时只是正常打开。
+  - 这两个 App 已经组合过时，打开原来的组合，上下位置不变。
+- **正在使用一个组合**：链接里的 App 在这个组合里，就切换到它；不在，就单独打开它。
+- **在主屏幕、多任务上，或 iPhone 已锁定**：只是正常打开链接里的 App。
+
+这种链接不受“从通知组合”和“从其他 App 组合”开关的影响。
 
 ## 书写规则
 
-- 链接要么写 `top` 和 `bottom`，要么写 `app`（可再加 `from`）。每个参数只能出现一次。参数重复、缺少 `top` 或 `bottom`，或 `app` 与它们同时出现时，不会打开组合。
-- PanoramicView 不认识的参数会被忽略；`main`、`slideover`、`from` 取 `top`、`bottom` 以外的值时，也按没写处理。
-- 链接里写的是 App。书签（从 Safari 添加到主屏幕的网页）不能写进链接。
-- PanoramicView 关闭，或链接无法打开（例如链接里的 App 没有安装，或写了两个 App 的链接在 iPhone 锁定时打开）时，会改为打开“设置”。
+- 每个链接只用一种写法：要么写 `top` 和 `bottom`，要么写 `app`（可加 `from`）。两种混写、缺少 `top` 或 `bottom`，或同一个参数写了两次，链接都无效。
+- 不认识的参数会被忽略。`main`、`slideover`、`from` 写了 `top`、`bottom` 以外的值，按没写处理。
+- 链接里只能写 App，不能写书签（从 Safari 添加到主屏幕的网页）。
+- 以下情况会改为打开“设置”：链接无效、PanoramicView 已关闭、链接里的 App 没有安装，或在 iPhone 锁定时打开写了两个 App 的链接。
 
 ## 示例
+
+### 用快捷指令打开固定的组合
 
 在快捷指令中添加“打开 URL”操作，填入：
 
@@ -48,4 +70,12 @@ App-prefs://panoramic/pair?app=com.apple.mobilenotes&from=bottom
 App-prefs://panoramic/pair?top=com.apple.mobilesafari&bottom=com.apple.mobilenotes&main=bottom&name=Reading%20Notes
 ```
 
-运行这个快捷指令，会打开名为“Reading Notes”的组合：Safari 在上方，备忘录在下方并作为主 App。
+运行后会打开名为“Reading Notes”的组合：Safari 在上方，备忘录在下方，正在使用的是备忘录。
+
+### 把备忘录加到当前 App 下方
+
+```
+App-prefs://panoramic/pair?app=com.apple.mobilenotes&from=bottom
+```
+
+例如正在全屏使用 Safari 时打开这个链接，备忘录会从下方加入，与 Safari 组成组合，并成为当前 App。
