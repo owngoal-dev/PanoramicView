@@ -23,18 +23,20 @@ If the two apps are already paired, the link opens that pair and changes only wh
 
 ```
 App-prefs://panoramic/pair?app=com.apple.mobilenotes
+App-prefs://panoramic/pair?app=com.apple.mobilenotes&from=bottom
 ```
 
 | Parameter | Value | Meaning |
 | --- | --- | --- |
 | `app` | Bundle identifier | The app to pair with the current app. Required. |
+| `from` | `top` or `bottom` | The side the app comes in from when it forms a new pair in portrait: `top` brings it in on top, as Pair from Notifications does; `bottom` brings it in at the bottom, as Pair from Other Apps does. Without it, `top`. |
 
-The link opens the app and pairs it with the current app, the same way Pair from Notifications does, whether or not that setting is on: in portrait, the app goes on top as the main app; if the two apps are already paired, that pair opens with it as the main app. In landscape, Pair in Landscape and Slide Over apply. If a pair is already open, an app in that pair becomes the current app, and any other app opens on its own. From the Home Screen or the App Switcher, or while the iPhone is locked, the app simply opens.
+The link opens the app and pairs it with the current app, whether or not Pair from Notifications or Pair from Other Apps is on: in portrait, the app goes on top or at the bottom, as `from` says, as the main app; if the two apps are already paired, that pair opens with it as the main app, each app keeping its place. In landscape, Pair in Landscape and Slide Over apply, whatever `from` says. If a pair is already open, an app in that pair becomes the current app, and any other app opens on its own. From the Home Screen or the App Switcher, or while the iPhone is locked, the app simply opens.
 
 ## Writing links
 
-- A link names either `top` and `bottom`, or `app` alone. Each parameter may appear once. A link that repeats a parameter, leaves out `top` or `bottom`, or combines `app` with them does not open a pair.
-- Parameters PanoramicView does not recognize are ignored, and so is a `main` or `slideover` value other than `top` or `bottom`.
+- A link names either `top` and `bottom`, or `app` (optionally with `from`). Each parameter may appear once. A link that repeats a parameter, leaves out `top` or `bottom`, or combines `app` with them does not open a pair.
+- Parameters PanoramicView does not recognize are ignored, and so is a `main`, `slideover` or `from` value other than `top` or `bottom`.
 - A link names apps. Bookmarks (web pages added to the Home Screen from Safari) cannot be named in a link.
 - If PanoramicView is turned off, or the link cannot be opened (for example, an app it names is not installed, or the iPhone is locked when the link names two apps), Settings opens instead.
 
