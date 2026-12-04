@@ -18,7 +18,7 @@ Two apps, full size, one swipe apart.
 - **Pair apps**: In an app, swipe up from the bottom and hold until “Release to keep” appears at the top. Let go, then open a second app. On an iPhone with a Home button, press the Home button once, then press it again and hold; once the app moves to the top, open a second app.
 - **Switch**: Tap the card peeking from the edge, or drag the divider between the two cards.
 - **Unpair**: Keep pulling the current app toward the screen edge, and it goes back to full screen.
-- **Menu**: Tap the handle on the divider to swap positions, rename the pair, or save it to the Home Screen. In landscape, you can also let the current app fill the screen and keep the other one in Slide Over.
+- **Menu**: Tap the handle on the divider to swap positions, replace the current app, rename the pair, or save it to the Home Screen. In landscape, you can also let the current app fill the screen and keep the other one in Slide Over.
 - **Drag and drop**: Drag content onto the other card to switch to it, then drop it in place.
 - **Picture in Picture**: A landscape video playing from the top app docks above the bottom app instead of floating over it.
 
