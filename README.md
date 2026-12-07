@@ -36,6 +36,8 @@ Honestly, PanoramicView isn’t easy to make. The parts of the system it relies 
 
 So if you find it useful and can afford it, we hope you’ll buy it on Havoc. That income is what lets us keep working on it and keep up with new versions of iOS.
 
+To everyone who has already bought it: we’re sorry. Seeing others use it without paying may make you feel your money wasn’t well spent, or even that you shouldn’t have paid at all. We wish we could stop the cracked copies, but honestly, in the age of AI, preventing cracking has become nearly impossible, and there’s only so much we can do. Your purchase isn’t wasted, though: every update, and every new version of iOS PanoramicView keeps up with, is made possible by it.
+
 Here’s how licensing works:
 
 - PanoramicView checks your license only when you open its settings, and works offline after that. Restarting SpringBoard, updating, or changing settings won’t turn it off.
