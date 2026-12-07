@@ -29,3 +29,19 @@ A pair icon on the Home Screen restores what was saved with it: the order of the
 ## Links
 
 Links open pairs from Shortcuts or other apps. See [Links](URL-SCHEME.md).
+
+## About Pirated Copies
+
+Honestly, PanoramicView isn’t easy to make. The parts of the system it relies on change with every iOS version, so each time we have to figure things out again, adapt again, and test again across iOS versions and devices. AI helps with development now, but AI tools need paid subscriptions too. Between the effort and those subscriptions, it costs us quite a lot.
+
+So if you find it useful and can afford it, we hope you’ll buy it on Havoc. That income is what lets us keep working on it and keep up with new versions of iOS.
+
+Here’s how licensing works:
+
+- PanoramicView checks your license only when you open its settings, and works offline after that. Restarting SpringBoard, updating, or changing settings won’t turn it off.
+- If you’ve bought it but it isn’t recognized, sign in to the Havoc account you bought it with in your package manager and try again. If that doesn’t help, reach us through the contact options on the Havoc page.
+- The check sends only this device’s identifier and model, fully encrypted. Nothing else is collected.
+- Without a license, PanoramicView simply stays off. It doesn’t affect anything else on your iPhone.
+- We won’t go after anyone using a modified copy. We just can’t know what was changed in it, so if something goes wrong, there’s little we can do to help.
+
+Thanks for reading.
