@@ -32,11 +32,11 @@ Links open pairs from Shortcuts or other apps. See [Links](URL-SCHEME.md).
 
 ## About Pirated Copies
 
-Honestly, PanoramicView isn’t easy to make. The parts of the system it relies on change with every iOS version, so each time we have to figure things out again, adapt again, and test again across iOS versions and devices. AI helps with development now, but AI tools need paid subscriptions too. Between the effort and those subscriptions, it costs us quite a lot.
+Honestly, PanoramicView isn’t easy to make. Getting it to work on each version of iOS is only the start. The hard part is the details: every animation, gesture and transition has to feel exactly like the system’s own, without a single flaw, so that it’s smooth to use. Getting those details right takes research, tuning and testing, again and again. AI helps with development now, but AI tools need paid subscriptions too. Between the effort and those subscriptions, it costs us quite a lot.
 
-So if you find it useful and can afford it, we hope you’ll buy it on Havoc. That income is what lets us keep working on it and keep up with new versions of iOS.
+So if you find it useful and can afford it, we hope you’ll buy it on Havoc. That income is what lets us keep making it better and more polished.
 
-To everyone who has already bought it: we’re sorry. Seeing others use it without paying may make you feel your money wasn’t well spent, or even that you shouldn’t have paid at all. We wish we could stop the cracked copies, but honestly, in the age of AI, preventing cracking has become nearly impossible, and there’s only so much we can do. Your purchase isn’t wasted, though: every update, and every new version of iOS PanoramicView keeps up with, is made possible by it.
+To everyone who has already bought it: we’re sorry. Seeing others use it without paying may make you feel your money wasn’t well spent, or even that you shouldn’t have paid at all. We wish we could stop the cracked copies, but honestly, in the age of AI, preventing cracking has become nearly impossible, and there’s only so much we can do. Your purchase isn’t wasted, though: it’s what keeps PanoramicView getting better and more polished.
 
 Here’s how licensing works:
 
