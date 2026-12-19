@@ -8,12 +8,18 @@ A screen twice as tall.
 
 Keep two apps open at full size, and move between them with a single swipe. One fills the screen while the other waits at the edge.
 
-[简体中文](README.zh-CN.md) · [Watch the Demo](https://www.youtube.com/watch?v=8bNVZihsi6E)
+[简体中文](README.zh-CN.md) · [🎬 Watch the Demo](https://www.youtube.com/watch?v=8bNVZihsi6E)
 
 ## Compatibility
 
-- iPhone with iOS 15 or later, with or without a Home button. iPad is not supported.
-- Rootless and roothide jailbreaks.
+- Regular iPhone with iOS 15 or later, with or without a Home button. iPhone Duo and iPad are not supported.
+- Dopamine. Rootless and roothide jailbreaks.
+
+## Inspiration
+
+iPhone Duo put two apps side by side on iPhone for the first time, and it made us want the same on the iPhones we already own.
+
+A regular iPhone has no room for two apps next to each other. Android showed another way: with Open Canvas on OnePlus and Boundless View on OPPO, apps live on a canvas larger than the display, and each one keeps its full size. PanoramicView brings that idea to iPhone.
 
 ## Pair
 
@@ -21,29 +27,41 @@ Keep two apps open at full size, and move between them with a single swipe. One 
 - On an iPhone with a Home button, press the Home button once, then press it again and hold.
 - Tap the card at the edge, or drag the divider, to switch.
 - Pull the current app toward the edge of the screen to unpair. It returns to full screen.
-- Pair in portrait or in landscape. The same app can be part of more than one pair.
+- Pair in portrait or in landscape.
+- The same app can be part of more than one pair.
 
-## Pair as You Go
+## Pair as you go
 
-- Pair from Notifications: tap a notification banner or the Dynamic Island, and its app pairs with the one you’re using.
-- Pair from Other Apps: an app opened from a link or the share sheet pairs the same way.
+- With Pair from Notifications, tap a notification banner or the Dynamic Island, and its app pairs with the one you’re using.
+- With Pair from Other Apps, open an app from a link or the share sheet, and it pairs with the one you’re using.
 
-## With a Pair
+## With a pair
 
+- In Picture in Picture, landscape video from the top app docks between the two apps, so nothing is covered. Return it to floating whenever you like.
+- Drag and Drop reaches across. Hold what you’re dragging over the other app and it comes forward.
+- In landscape, let one app fill the screen and keep the other in Slide Over.
+- While the keyboard is up, the current app moves to the top of the screen.
+- With Keep Both Apps Running, the other app carries on while you use the current one, instead of going to the background.
+- Phone and FaceTime calls can be part of a pair.
 - Tap the handle to swap positions, replace the current app, or rename the pair.
-- Slide Over in landscape.
-- Picture in Picture docks between the two apps.
-- Drag and Drop across the two apps.
-- Keep Both Apps Running: the other app keeps running in the background.
 
-## Keep It
+## Keep it
 
-- A pair is one card in the App Switcher. Swipe it up to unpair.
-- Save a pair to the Home Screen, or open it with a [link](URL-SCHEME.md).
+- A pair is one card in the App Switcher, with both names and both icons.
+- Swipe the card up to unpair. Both apps stay open.
+- Pairs are still there after a restart.
+- Save a pair to the Home Screen and open both apps with one tap.
+- Bookmarks on the Home Screen can be paired too.
+- Open a pair with a link, from Shortcuts or anywhere else a link can go. A link can also pair any app with the one you’re using. See [Links](https://github.com/owngoal-dev/PanoramicView/blob/main/URL-SCHEME.md).
 
 ## Settings
 
-- Per-App Settings. If an app’s layout looks wrong in a pair, set its Layout Compatibility to Three-Finger Scrolling.
+- A switch for every feature, each with a short preview.
+- Per-App Settings, for apps that need their own options. If an app’s layout looks wrong in a pair, set its Layout Compatibility to Three-Finger Scrolling.
+- Advanced options for the finer points, such as pulling to unpair and moving up with the keyboard.
+- Tips for your first pair, which you can show again at any time.
+- Haptic feedback.
+- Available in 16 languages, including English, Chinese, Japanese, Korean, French, German, and Spanish.
 
 ## About Pirated Copies
 
