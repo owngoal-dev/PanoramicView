@@ -4,31 +4,46 @@
 
 [<img width="150" src="https://docs.havoc.app/img/badges/get_square.svg" />][now-on-havoc]
 
-Two apps, full size, one swipe apart.
+A screen twice as tall.
 
-[简体中文](README.zh-CN.md)
+Keep two apps open at full size, and move between them with a single swipe. One fills the screen while the other waits at the edge.
+
+[简体中文](README.zh-CN.md) · [Watch the Demo](https://www.youtube.com/watch?v=8bNVZihsi6E)
 
 ## Compatibility
 
-- iOS 15.0 and later
-- Rootless and roothide jailbreaks
+- iPhone with iOS 15 or later, with or without a Home button. iPad is not supported.
+- Rootless and roothide jailbreaks.
 
-## Usage
+## Pair
 
-- **Pair apps**: In an app, swipe up from the bottom and hold until “Release to keep” appears at the top. Let go, then open a second app. On an iPhone with a Home button, press the Home button once, then press it again and hold; once the app moves to the top, open a second app.
-- **Switch**: Tap the card peeking from the edge, or drag the divider between the two cards.
-- **Unpair**: Keep pulling the current app toward the screen edge, and it goes back to full screen.
-- **Menu**: Tap the handle on the divider to swap positions, replace the current app, rename the pair, or save it to the Home Screen. In landscape, you can also let the current app fill the screen and keep the other one in Slide Over.
-- **Drag and drop**: Drag content onto the other card to switch to it, then drop it in place.
-- **Picture in Picture**: A landscape video playing from the top app docks above the bottom app instead of floating over it.
+- Swipe up from the bottom of an app and hold. When “Release to keep” appears, let go and choose another app from the Home Screen or App Switcher.
+- On an iPhone with a Home button, press the Home button once, then press it again and hold.
+- Tap the card at the edge, or drag the divider, to switch.
+- Pull the current app toward the edge of the screen to unpair. It returns to full screen.
+- Pair in portrait or in landscape. The same app can be part of more than one pair.
 
-A pair shows up as a single card in the App Switcher. Swiping it away only unpairs the apps.
+## Pair as You Go
 
-A pair icon on the Home Screen restores what was saved with it: the order of the two apps, the main app, and whether the pair opens in Slide Over. An icon saved without Slide Over opens in the ordinary layout even if you turned on Slide Over later. In Slide Over, a saved pair opens on the app that fills the screen. Going back to the same pair straight from the App Switcher keeps Slide Over open; going Home, switching to another app, or locking the iPhone closes it.
+- Pair from Notifications: tap a notification banner or the Dynamic Island, and its app pairs with the one you’re using.
+- Pair from Other Apps: an app opened from a link or the share sheet pairs the same way.
 
-## Links
+## With a Pair
 
-Links open pairs from Shortcuts or other apps. See [Links](URL-SCHEME.md).
+- Tap the handle to swap positions, replace the current app, or rename the pair.
+- Slide Over in landscape.
+- Picture in Picture docks between the two apps.
+- Drag and Drop across the two apps.
+- Keep Both Apps Running: the other app keeps running in the background.
+
+## Keep It
+
+- A pair is one card in the App Switcher. Swipe it up to unpair.
+- Save a pair to the Home Screen, or open it with a [link](URL-SCHEME.md).
+
+## Settings
+
+- Per-App Settings. If an app’s layout looks wrong in a pair, set its Layout Compatibility to Three-Finger Scrolling.
 
 ## About Pirated Copies
 
