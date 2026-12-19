@@ -63,6 +63,10 @@ A regular iPhone has no room for two apps next to each other. Android showed ano
 - Haptic feedback.
 - Available in 16 languages, including English, Chinese, Japanese, Korean, French, German, and Spanish.
 
+## Privacy
+
+See the [Privacy Policy](PRIVACY.md).
+
 ## About Pirated Copies
 
 Honestly, PanoramicView isn’t easy to make. Getting it to work on each version of iOS is only the start. The hard part is the details: every animation, gesture and transition has to feel exactly like the system’s own, without a single flaw, so that it’s smooth to use. Getting those details right takes research, tuning and testing, again and again. AI helps with development now, but AI tools need paid subscriptions too. Between the effort and those subscriptions, it costs us quite a lot.
